@@ -1,0 +1,12 @@
+{"t":"2026-07-27T19:16:48.629Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-07-27T19:16:48.647Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
+{"t":"2026-07-27T19:16:53.576Z","event":"public_url_error","where":"boot","shop":"http://localhost:3000"}
+{"t":"2026-08-10T13:48:12.969Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-08-10T13:48:12.976Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
+{"t":"2026-08-10T13:48:18.041Z","event":"public_url_error","where":"boot","shop":"http://localhost:3000"}
+{"t":"2026-08-10T13:52:18.604Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-08-10T13:52:18.608Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
+{"t":"2026-08-10T13:53:12.899Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-08-10T13:53:12.902Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
+{"t":"2026-08-11T11:39:01.043Z","event":"public_url_error","where":"resolve","resolved":"http://localhost:3000"}
+{"t":"2026-08-11T11:39:01.059Z","event":"public_url_error","where":"boot","publicUrl":"http://localhost:3000"}
